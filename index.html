@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabores do Lar - Confeitaria Artesanal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/css/main.css">
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="70">
+    <!-- Navegação -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h1>Sabores do Lar</h1>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#inicio" class="nav-link active"><i class="fa-solid fa-house"></i> Início</a>
+                <a href="#sobre" class="nav-link"><i class="fa-solid fa-circle-info"></i> Sobre</a>
+                <a href="#cardapio" class="nav-link"><i class="fas fa-utensils"></i> Cardápio</a>
+                <a href="#contato" class="nav-link"><i class="fa fa-phone"></i> Contato</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-background">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-line">Doces que</span>
+                    <span class="title-line highlight">Encantam</span>
+                </h1>
+                <p class="hero-subtitle">Experimente o sabor da felicidade em cada mordida. Criamos momentos especiais
+                    através de sabores únicos e artesanais.</p>
+                <div class="hero-buttons">
+                    <a href="#cardapio" class="btn btn-primary">
+                        <span>Ver Cardápio</span>
+                        <i class="fas fa-book-open"></i>
+                    </a>
+                    <a href="#contato" class="btn btn-secondary">
+                        <i class="fas fa-phone"></i>
+                        <span>Fazer Pedido</span>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Clientes Felizes</div>
+                </div>
+                <!-- <div class="stat-item">
+                    <div class="stat-number">50+</div>
+                    <div class="stat-label">Receitas Únicas</div>
+                </div> -->
+                <!-- <div class="stat-item">
+                    <div class="stat-number">5</div>
+                    <div class="stat-label">Anos de Experiência</div>
+                </div> -->
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Nossa História</h2>
+                    <p class="about-description">
+                        Sabores do Lar nasceu do sonho de levar alegria e sabor para cada mesa.
+                        Somos uma pequena confeitaria familiar na região de João Pessoa/PB, dedicada a criar doces
+                        artesanais que
+                        transformam momentos simples em celebrações inesquecíveis.
+                    </p>
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-heart"></i>
+                            <span>Feito com amor</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-leaf"></i>
+                            <span>Ingredientes naturais</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-clock"></i>
+                            <span>Sempre fresquinho</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-container">
+                        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80"
+                            alt="Nossa confeitaria">
+                        <div class="image-decoration"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cardápio Section -->
+    <section id="cardapio" class="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nossas Delícias</h2>
+                <p class="section-subtitle">Cada produto é cuidadosamente preparado com ingredientes selecionados</p>
+            </div>
+
+            <div class="menu-tabs">
+                <button class="tab-btn active" data-tab="doces">
+                    <i class="fas fa-birthday-cake"></i>
+                    <span>Doces</span>
+                </button>
+                <button class="tab-btn" data-tab="salgados">
+                    <i class="fas fa-hamburger"></i>
+                    <span>Salgados</span>
+                </button>
+                <button class="tab-btn" data-tab="pizzas">
+                    <i class="fas fa-pizza-slice"></i>
+                    <span>Pizzas</span>
+                </button>
+            </div>
+
+            <div class="menu-content">
+                <!-- Doces -->
+                <div class="tab-content active" id="doces">
+                    <div class="menu-grid">
+                        <div class="menu-item" data-product="Bolo de Chocolate Premium">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Bolo de Chocolate">
+                                <div class="item-overlay">
+                                    <button class="btn-order">
+                                        <i class="fas fa-shopping-cart"></i>
+                                        <span>Pedir Agora</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="item-content">
+                                <h3 class="item-title">Bolo de Chocolate Premium</h3>
+                                <p class="item-description">Cremoso e irresistível, feito com chocolate belga e
+                                    cobertura especial</p>
+                                <div class="item-price">A partir de R$ 45,00</div>
+                            </div>
+                        </div>
+
+                        <div class="menu-item" data-product="Cupcakes Gourmet">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1614707267537-b85aaf00c4b7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Cupcakes">
+                                <div class="item-overlay">
+                                    <button class="btn-order">
+                                        <i class="fas fa-shopping-cart"></i>
+                                        <span>Pedir Agora</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="item-content">
+                                <h3 class="item-title">Cupcakes Gourmet</h3>
+                                <p class="item-description">Coloridos e saborosos, com diversos sabores e decorações
+                                    únicas</p>
+                                <div class="item-price">R$ 8,00 cada</div>
+                            </div>
+                        </div>
+
+                        <div class="menu-item" data-product="Torta de Frutas Vermelhas">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Torta de Frutas">
+                                <div class="item-overlay">
+                                    <button class="btn-order">
+                                        <i class="fas fa-shopping-cart"></i>
+                                        <span>Pedir Agora</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="item-content">
+                                <h3 class="item-title">Torta de Frutas Vermelhas</h3>
+                                <p class="item-description">Massa crocante com creme e frutas frescas da estação</p>
+                                <div class="item-price">A partir de R$ 55,00</div>
+                            </div>
+                        </div>
+
+                        <div class="menu-item" data-product="Brigadeiros Gourmet">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Brigadeiros">
+                                <div class="item-overlay">
+                                    <button class="btn-order">
+                                        <i class="fas fa-shopping-cart"></i>
+                                        <span>Pedir Agora</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="item-content">
+                                <h3 class="item-title">Brigadeiros Gourmet</h3>
+                                <p class="item-description">Clássicos brasileiros com sabores especiais e coberturas
+                                    premium</p>
+                                <div class="item-price">R$ 3,50 cada</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Salgados -->
+                <div class="tab-content" id="salgados">
+                    <div class="menu-grid">
+                        <div class="menu-item" data-product="Coxinha Especial">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Coxinha">
+                                <div class="item-overlay">
+                                    <button class="btn-order">
+                                        <i class="fas fa-shopping-cart"></i>
+                                        <span>Pedir Agora</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="item-content">
+                                <h3 class="item-title">Coxinha Especial</h3>
+                                <p class="item-description">Recheio cremoso de frango desfiado com temperos especiais
+                                </p>
+                                <div class="item-price">R$ 6,00 cada</div>
+                            </div>
+                        </div>
+
+                        <div class="menu-item" data-product="Pastel Assado">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Pastel">
+                                <div class="item-overlay">
+                                    <button class="btn-order">
+                                        <i class="fas fa-shopping-cart"></i>
+                                        <span>Pedir Agora</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="item-content">
+                                <h3 class="item-title">Pastel Assado</h3>
+                                <p class="item-description">Massa crocante com recheios variados, versão mais saudável
+                                </p>
+                                <div class="item-price">R$ 7,50 cada</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pizzas -->
+                <div class="tab-content" id="pizzas">
+                    <div class="menu-grid">
+                        <div class="menu-item" data-product="Pizza Margherita Artesanal">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Pizza Margherita">
+                                <div class="item-overlay">
+                                    <button class="btn-order">
+                                        <i class="fas fa-shopping-cart"></i>
+                                        <span>Pedir Agora</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="item-content">
+                                <h3 class="item-title">Pizza Margherita Artesanal</h3>
+                                <p class="item-description">Massa artesanal, molho especial, mussarela e manjericão
+                                    fresco</p>
+                                <div class="item-price">R$ 35,00</div>
+                            </div>
+                        </div>
+
+                        <div class="menu-item" data-product="Pizza Calabresa Premium">
+                            <div class="item-image">
+                                <img src="https://t4.ftcdn.net/jpg/02/96/96/71/360_F_296967135_DAjY06XgRvqzYr3WYzHvmQp4C66QxM00.jpg"
+                                    alt="Pizza Calabresa">
+                                <div class="item-overlay">
+                                    <button class="btn-order">
+                                        <i class="fas fa-shopping-cart"></i>
+                                        <span>Pedir Agora</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="item-content">
+                                <h3 class="item-title">Pizza Calabresa Premium</h3>
+                                <p class="item-description">Calabresa especial, cebola roxa, azeitonas e queijo de
+                                    qualidade</p>
+                                <div class="item-price">R$ 38,00</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato Section -->
+    <section id="contato" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2 class="section-title">Fale Conosco</h2>
+                    <p class="contact-description">
+                        Estamos prontos para atender você! Entre em contato conosco para fazer seu pedido
+                        ou tirar suas dúvidas. Será um prazer ajudá-lo.
+                    </p>
+
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="method-content">
+                                <h3>WhatsApp</h3>
+                                <p>(83) 99134-8169</p>
+                                <a href="https://wa.me/5583991348169" class="method-link" target="_blank">Enviar
+                                    mensagem</a>
+                            </div>
+                        </div>
+
+                        <!-- <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="method-content">
+                                <h3>E-mail</h3>
+                                <p>contato@saboresdolar.com.br</p>
+                                <a href="mailto:contato@saboresdolar.com.br" class="method-link">Enviar e-mail</a>
+                            </div>
+                        </div> -->
+
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="method-content">
+                                <h3>Localização</h3>
+                                <p>Rua Josiara Telino, 370<br>Bancários - João Pessoa/PB</p>
+                                <a href="https://maps.app.goo.gl/3neoTadAZzSanJmt8" class="method-link"
+                                    target="_blank">Ver no mapa</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form id="contact-form" class="form">
+                        <div class="form-group">
+                            <label for="nome">Nome completo</label>
+                            <input type="text" id="nome" name="nome" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">E-mail</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="telefone">Telefone</label>
+                                <input type="tel" id="telefone" name="telefone" required>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="produto">Produto de interesse</label>
+                            <select id="produto" name="produto">
+                                <option value selected disabled hidden>Selecione um produto</option>
+                                <option value="Bolo de Chocolate Premium">Bolo de Chocolate Premium</option>
+                                <option value="Cupcakes Gourmet">Cupcakes Gourmet</option>
+                                <option value="Torta de Frutas Vermelhas">Torta de Frutas Vermelhas</option>
+                                <option value="Brigadeiros Gourmet">Brigadeiros Gourmet</option>
+                                <option value="Coxinha Especial">Coxinha Especial</option>
+                                <option value="Pastel Assado">Pastel Assado</option>
+                                <option value="Pizza Margherita Artesanal">Pizza Margherita Artesanal</option>
+                                <option value="Pizza Calabresa Premium">Pizza Calabresa Premium</option>
+                                <option value="Outro">Outro</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mensagem">Mensagem</label>
+                            <textarea style="resize: none;" id="mensagem" name="mensagem" rows="4"
+                                placeholder="Conte-nos mais sobre seu pedido ou dúvida..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Enviar Mensagem</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Sabores do Lar</h3>
+                    <p>Criando momentos especiais através de sabores únicos e artesanais desde 2025.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/saboresdolar._/" class="social-link" target="_blank">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <!-- <a href="#" class="social-link">
+                            <i class="fab fa-facebook"></i>
+                        </a> -->
+                        <a href="https://wa.me/5583991348169" class="social-link" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Navegação</h4>
+                        <ul>
+                            <li><a href="#inicio">Início</a></li>
+                            <li><a href="#sobre">Sobre</a></li>
+                            <li><a href="#cardapio">Cardápio</a></li>
+                            <li><a href="#contato">Contato</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Produtos</h4>
+                        <ul>
+                            <li><a href="#cardapio">Doces</a></li>
+                            <li><a href="#cardapio">Salgados</a></li>
+                            <li><a href="#cardapio">Pizzas</a></li>
+                            <li><a href="#cardapio">Encomendas</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-column">
+                        <h4>Contato</h4>
+                        <ul>
+                            <li><i class="fa fa-phone"></i> (83) 99134-8169</li>
+                            <!-- <li>contato@saboresdolar.com.br</li> -->
+                            <li><i class="fas fa-map-marker-alt"></i> Rua Josiara Telino, 370</li>
+                            <li><i class="fas fa-map-marker-alt"></i> Bancários - João Pessoa/PB</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 <a href="https://rmsites.vercel.app/">WebSites RM</a>. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/5583991348169" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-text">Fale conosco</span>
+    </a>
+
+    <!-- Modal de Pedido -->
+    <div id="order-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Fazer Pedido</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="product-info">
+                    <h4 id="modal-product-name"></h4>
+                    <p id="modal-product-description"></p>
+                </div>
+                <form id="order-form" class="form">
+                    <div class="form-group">
+                        <label for="order-nome">Nome completo</label>
+                        <input type="text" id="order-nome" name="nome" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="order-email">E-mail</label>
+                            <input type="email" id="order-email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="order-telefone">Telefone</label>
+                            <input type="tel" id="order-telefone" name="telefone" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="order-quantidade">Quantidade</label>
+                        <input type="number" id="order-quantidade" name="quantidade" min="1" value="1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="order-observacoes">Observações</label>
+                        <textarea style="resize: none;" id="order-observacoes" name="observacoes" rows="3"
+                            placeholder="Alguma observação especial sobre seu pedido?"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span>Confirmar Pedido</span>
+                        <i class="fas fa-check"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
