@@ -7,8 +7,30 @@ document.addEventListener('DOMContentLoaded', function () {
     const navMenu = document.getElementById('nav-menu');
     const navLinks = document.querySelectorAll('.nav-link');
 
-    // ===== MÁSQUARA DE TELEFONE =====
+    // ===== MÁSQUARA DE TELEFONE FORMULARIO =====
     const telefoneInput = document.getElementById('telefone');
+
+    // Função para aplicar a máscara de telefone
+    function aplicarMascaraTelefone(telefone) {
+        let valor = telefone.value.replace(/\D/g, ''); // Remove tudo que não for número
+        if (valor.length <= 2) {
+            telefone.value = `(${valor}`;
+        } else if (valor.length <= 7) {
+            telefone.value = `(${valor.slice(0, 2)}) ${valor.slice(2)}`;
+        } else {
+            telefone.value = `(${valor.slice(0, 2)}) ${valor.slice(2, 7)}-${valor.slice(7, 11)}`;
+        }
+    }
+
+    // Aplica a máscara no campo telefone quando o usuário digitar
+    if (telefoneInput) {
+        telefoneInput.addEventListener('input', function () {
+            aplicarMascaraTelefone(telefoneInput);
+        });
+    }
+
+    // ===== MÁSQUARA DE TELEFONE MODAL =====
+    const telefoneInput = document.getElementById('order-telefone');
 
     // Função para aplicar a máscara de telefone
     function aplicarMascaraTelefone(telefone) {
