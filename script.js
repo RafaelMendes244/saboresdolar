@@ -182,7 +182,6 @@ document.addEventListener('DOMContentLoaded', function () {
         contactForm.addEventListener('submit', function (e) {
             e.preventDefault();
 
-            // Simular envio (aqui você integraria com seu backend)
             const formData = new FormData(this);
             const data = Object.fromEntries(formData);
 
@@ -192,18 +191,19 @@ document.addEventListener('DOMContentLoaded', function () {
                 return;
             }
 
-            // Simular delay de envio
-            const submitButton = this.querySelector('button[type="submit"]');
-            const originalText = submitButton.innerHTML;
-            submitButton.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Enviando...';
-            submitButton.disabled = true;
+            // Criar mensagem para WhatsApp
+            let message = `*Nova mensagem de contato:*%0A%0A`;
+            message += `*Nome:* ${data.nome}%0A`;
+            message += `*Email:* ${data.email}%0A`;
+            message += `*Telefone:* ${data.telefone}%0A`;
+            message += `*Produto de interesse:* ${data.produto || 'Não especificado'}%0A`;
+            message += `*Mensagem:* ${data.mensagem || 'Nenhuma mensagem adicional'}`;
 
-            setTimeout(() => {
-                showNotification('Mensagem enviada com sucesso! Entraremos em contato em breve.');
-                this.reset();
-                submitButton.innerHTML = originalText;
-                submitButton.disabled = false;
-            }, 2000);
+            // Redirecionar para WhatsApp
+            window.open(`https://wa.me/5583991348169?text=${message}`, '_blank');
+
+            showNotification('Redirecionando para WhatsApp para completar seu contato');
+            this.reset();
         });
     }
 
@@ -222,19 +222,22 @@ document.addEventListener('DOMContentLoaded', function () {
                 return;
             }
 
-            // Simular delay de envio
-            const submitButton = this.querySelector('button[type="submit"]');
-            const originalText = submitButton.innerHTML;
-            submitButton.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Processando...';
-            submitButton.disabled = true;
+            // Criar mensagem para WhatsApp
+            let message = `*NOVO PEDIDO - Sabores do Lar*%0A%0A`;
+            message += `*Produto:* ${productName}%0A`;
+            message += `*Quantidade:* ${data.quantidade}%0A%0A`;
+            message += `*Dados do cliente:*%0A`;
+            message += `Nome: ${data.nome}%0A`;
+            message += `Telefone: ${data.telefone}%0A`;
+            message += `Email: ${data.email}%0A`;
+            message += `Observações: ${data.observacoes || 'Nenhuma'}`;
 
-            setTimeout(() => {
-                showNotification(`Pedido de ${productName} realizado com sucesso! Entraremos em contato para confirmar os detalhes.`);
-                this.reset();
-                closeModal();
-                submitButton.innerHTML = originalText;
-                submitButton.disabled = false;
-            }, 2000);
+            // Redirecionar para WhatsApp
+            window.open(`https://wa.me/5583991348169?text=${message}`, '_blank');
+
+            showNotification('Redirecionando para WhatsApp para confirmar seu pedido');
+            this.reset();
+            closeModal();
         });
     }
 

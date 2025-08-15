@@ -2,6 +2,30 @@
 <html lang="pt-BR">
 
 <head>
+    <!-- Novas meta tags SEO -->
+    <meta name="description"
+        content="Confeitaria artesanal em João Pessoa - Bolos, tortas salgadas, doces e salgados feitos com ingredientes selecionados e muito amor. Encomendas pelo WhatsApp (83) 99134-8169">
+    <meta name="keywords"
+        content="confeitaria, bolo, doces, salgados, João Pessoa, encomendas, tortas, sobremesas, bolos artesanais">
+    <meta name="author" content="Sabores do Lar">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://saboresdolar.vercel.app/">
+    <meta property="og:title" content="Sabores do Lar - Confeitaria Artesanal em João Pessoa">
+    <meta property="og:description"
+        content="Doces e salgados artesanais feitos com ingredientes selecionados. Encomendas pelo WhatsApp (83) 99134-8169">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://saboresdolar.vercel.app/">
+    <meta property="twitter:title" content="Sabores do Lar - Confeitaria Artesanal em João Pessoa">
+    <meta property="twitter:description"
+        content="Doces e salgados artesanais feitos com ingredientes selecionados. Encomendas pelo WhatsApp (83) 99134-8169">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="/favicon.png">
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sabores do Lar - Confeitaria Artesanal</title>
@@ -134,19 +158,37 @@
                     <i class="fas fa-hamburger"></i>
                     <span>Salgados</span>
                 </button>
-                <button class="tab-btn" data-tab="pizzas">
+                <!-- <button class="tab-btn" data-tab="pizzas">
                     <i class="fas fa-pizza-slice"></i>
                     <span>Pizzas</span>
-                </button>
+                </button> -->
             </div>
 
             <div class="menu-content">
                 <!-- Doces -->
                 <div class="tab-content active" id="doces">
                     <div class="menu-grid">
-                        <div class="menu-item" data-product="Bolo de Chocolate Premium">
+                        <div class="menu-item" data-product="Bolo Chocolatudo">
                             <div class="item-image">
                                 <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                                    alt="Bolo Chocolatudo">
+                                <div class="item-overlay">
+                                    <button class="btn-order">
+                                        <i class="fas fa-shopping-cart"></i>
+                                        <span>Pedir Agora</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="item-content">
+                                <h3 class="item-title">Bolo Chocolatudo</h3>
+                                <p class="item-description">Cremoso e irresistível, feito com cobertura especial</p>
+                                <div class="item-price">R$ 70,00 - 1KG</div>
+                            </div>
+                        </div>
+
+                        <div class="menu-item" data-product="Bolo de Chocolate">
+                            <div class="item-image">
+                                <img src="https://images.unsplash.com/photo-1586985289906-406988974504?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
                                     alt="Bolo de Chocolate">
                                 <div class="item-overlay">
                                     <button class="btn-order">
@@ -156,17 +198,16 @@
                                 </div>
                             </div>
                             <div class="item-content">
-                                <h3 class="item-title">Bolo de Chocolate Premium</h3>
-                                <p class="item-description">Cremoso e irresistível, feito com chocolate belga e
-                                    cobertura especial</p>
-                                <div class="item-price">A partir de R$ 45,00</div>
+                                <h3 class="item-title">Bolo de Chocolate</h3>
+                                <p class="item-description">Bolo de Chocolate com Recheio, irresistível</p>
+                                <div class="item-price">R$ 50,00 - 1KG</div>
                             </div>
                         </div>
 
-                        <div class="menu-item" data-product="Cupcakes Gourmet">
+                        <div class="menu-item" data-product="Bolo no Pote">
                             <div class="item-image">
-                                <img src="https://images.unsplash.com/photo-1614707267537-b85aaf00c4b7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
-                                    alt="Cupcakes">
+                                <img src="https://www.minhasreceitas.blog.br/wp-content/uploads/2020/08/Bolo-no-pote-1.jpg.webp"
+                                    alt="Bolo no Pote">
                                 <div class="item-overlay">
                                     <button class="btn-order">
                                         <i class="fas fa-shopping-cart"></i>
@@ -175,32 +216,13 @@
                                 </div>
                             </div>
                             <div class="item-content">
-                                <h3 class="item-title">Cupcakes Gourmet</h3>
-                                <p class="item-description">Coloridos e saborosos, com diversos sabores e decorações
-                                    únicas</p>
-                                <div class="item-price">R$ 8,00 cada</div>
+                                <h3 class="item-title">Bolo no Pote</h3>
+                                <p class="item-description">Bolo no Pote, Sabores Variados</p>
+                                <div class="item-price">R$ 15,00 - UNIDADE</div>
                             </div>
                         </div>
 
-                        <div class="menu-item" data-product="Torta de Frutas Vermelhas">
-                            <div class="item-image">
-                                <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
-                                    alt="Torta de Frutas">
-                                <div class="item-overlay">
-                                    <button class="btn-order">
-                                        <i class="fas fa-shopping-cart"></i>
-                                        <span>Pedir Agora</span>
-                                    </button>
-                                </div>
-                            </div>
-                            <div class="item-content">
-                                <h3 class="item-title">Torta de Frutas Vermelhas</h3>
-                                <p class="item-description">Massa crocante com creme e frutas frescas da estação</p>
-                                <div class="item-price">A partir de R$ 55,00</div>
-                            </div>
-                        </div>
-
-                        <div class="menu-item" data-product="Brigadeiros Gourmet">
+                        <!-- <div class="menu-item" data-product="Brigadeiros Gourmet">
                             <div class="item-image">
                                 <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
                                     alt="Brigadeiros">
@@ -217,17 +239,17 @@
                                     premium</p>
                                 <div class="item-price">R$ 3,50 cada</div>
                             </div>
-                        </div>
+                        </div> -->
                     </div>
                 </div>
 
                 <!-- Salgados -->
                 <div class="tab-content" id="salgados">
                     <div class="menu-grid">
-                        <div class="menu-item" data-product="Coxinha Especial">
+                        <div class="menu-item" data-product="Torta Salgada de Frango">
                             <div class="item-image">
-                                <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
-                                    alt="Coxinha">
+                                <img src="https://guiadacozinha.com.br/wp-content/uploads/2020/11/Torta-de-frango-de-liquidificador.jpg"
+                                    alt="Torta Salgada de Frango">
                                 <div class="item-overlay">
                                     <button class="btn-order">
                                         <i class="fas fa-shopping-cart"></i>
@@ -236,17 +258,17 @@
                                 </div>
                             </div>
                             <div class="item-content">
-                                <h3 class="item-title">Coxinha Especial</h3>
+                                <h3 class="item-title">Torta Salgada de Frango</h3>
                                 <p class="item-description">Recheio cremoso de frango desfiado com temperos especiais
                                 </p>
-                                <div class="item-price">R$ 6,00 cada</div>
+                                <div class="item-price">R$ 70,00 - 1KG e 300 GRAMAS</div>
                             </div>
                         </div>
 
-                        <div class="menu-item" data-product="Pastel Assado">
+                        <div class="menu-item" data-product="Torta Salgada">
                             <div class="item-image">
-                                <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
-                                    alt="Pastel">
+                                <img src="https://facabonito.com.br/wp-content/uploads/2025/04/Torta-Salgada-Facil-Receita-Pratica-e-Economica-para-o-Dia-a-Dia.webp"
+                                    alt="Torta Salgada">
                                 <div class="item-overlay">
                                     <button class="btn-order">
                                         <i class="fas fa-shopping-cart"></i>
@@ -255,17 +277,17 @@
                                 </div>
                             </div>
                             <div class="item-content">
-                                <h3 class="item-title">Pastel Assado</h3>
+                                <h3 class="item-title">Torta Salgada</h3>
                                 <p class="item-description">Massa crocante com recheios variados, versão mais saudável
                                 </p>
-                                <div class="item-price">R$ 7,50 cada</div>
+                                <div class="item-price">R$ 35,00 - 500 GRAMAS</div>
                             </div>
                         </div>
                     </div>
                 </div>
 
                 <!-- Pizzas -->
-                <div class="tab-content" id="pizzas">
+                <!-- <div class="tab-content" id="pizzas">
                     <div class="menu-grid">
                         <div class="menu-item" data-product="Pizza Margherita Artesanal">
                             <div class="item-image">
@@ -305,7 +327,7 @@
                             </div>
                         </div>
                     </div>
-                </div>
+                </div> -->
             </div>
         </div>
     </section>
@@ -381,14 +403,11 @@
                             <label for="produto">Produto de interesse</label>
                             <select id="produto" name="produto">
                                 <option value selected disabled hidden>Selecione um produto</option>
-                                <option value="Bolo de Chocolate Premium">Bolo de Chocolate Premium</option>
-                                <option value="Cupcakes Gourmet">Cupcakes Gourmet</option>
-                                <option value="Torta de Frutas Vermelhas">Torta de Frutas Vermelhas</option>
-                                <option value="Brigadeiros Gourmet">Brigadeiros Gourmet</option>
-                                <option value="Coxinha Especial">Coxinha Especial</option>
-                                <option value="Pastel Assado">Pastel Assado</option>
-                                <option value="Pizza Margherita Artesanal">Pizza Margherita Artesanal</option>
-                                <option value="Pizza Calabresa Premium">Pizza Calabresa Premium</option>
+                                <option value="Bolo Chocolatudo">Bolo de Chocolatudo</option>
+                                <option value="Bolo de Chocolate">Bolo de Chocolate</option>
+                                <option value="Bolo no Pote">Bolo no Pote</option>
+                                <option value="Torta Salgada de Frango">Torta Salgada de Frango</option>
+                                <option value="Torta Salgada">Torta Salgada</option>
                                 <option value="Outro">Outro</option>
                             </select>
                         </div>
@@ -445,7 +464,7 @@
                         <ul>
                             <li><a href="#cardapio">Doces</a></li>
                             <li><a href="#cardapio">Salgados</a></li>
-                            <li><a href="#cardapio">Pizzas</a></li>
+                            <!-- <li><a href="#cardapio">Pizzas</a></li> -->
                             <li><a href="#cardapio">Encomendas</a></li>
                         </ul>
                     </div>
@@ -463,7 +482,7 @@
             </div>
 
             <div class="footer-bottom">
-                <p>&copy; 2025 <a href="https://rmsites.vercel.app/">WebSites RM</a>. Todos os direitos reservados.</p>
+                <p>&copy; 2025 <a href="https://rmsites.vercel.app/" target="_blank">WebSites RM</a>. Todos os direitos reservados.</p>
             </div>
         </div>
     </footer>
@@ -524,6 +543,47 @@
     </div>
 
     <script src="script.js"></script>
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Bakery",
+  "name": "Sabores do Lar",
+  "@id": "",
+  "url": "https://saboresdolar.vercel.app/",
+  "telephone": "+5583991348169",
+  "priceRange": "$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rua Josiara Telino, 370",
+    "addressLocality": "João Pessoa",
+    "addressRegion": "PB",
+    "postalCode": "58051-000",
+    "addressCountry": "BR"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": -7.1196,
+    "longitude": -34.8453
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "opens": "08:00",
+    "closes": "18:00"
+  },
+  "sameAs": [
+    "https://www.instagram.com/saboresdolar._/"
+  ]
+}
+</script>
 </body>
 
 </html>
