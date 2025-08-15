@@ -129,7 +129,7 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     });
 
-    / ===== MÁSQUARA DE TELEFONE =====
+    // ===== MÁSQUARA DE TELEFONE =====
     const telefoneInput = document.getElementById('telefone');
 
     // Função para aplicar a máscara de telefone
